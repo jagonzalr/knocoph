@@ -39,7 +39,7 @@ jobs:
       # Production dependencies: auto-merge with patch changeset
       - name: Checkout code
         if: steps.metadata.outputs.dependency-group == 'auto-merge-patch-verion-upgrades-of-production-dependencies'
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.head_ref }}
           token: ${{ secrets.GITHUB_TOKEN }}
